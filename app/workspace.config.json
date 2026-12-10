@@ -1,6 +1,6 @@
 {
   "_note": "Team-wide settings, committed. The GitHub App client ID is public (not a secret). See docs/github-app-setup.md.",
-  "githubAppClientId": "",
+  "githubAppClientId": "Iv23liqQFmlR39XTVVVi",
   "project": {
     "name": "Junior",
     "owner": "hadarlev1",
